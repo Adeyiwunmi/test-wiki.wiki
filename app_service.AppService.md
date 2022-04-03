@@ -35,4 +35,4 @@ fnnfnf
 
 #### Defined in
 
-[app.service.ts:9](https://github.com/Adeyiwunmi/test-wiki/blob/856b04f/src/app.service.ts#L9)
+[app.service.ts:9](https://github.com/Adeyiwunmi/test-wiki/blob/3bd1698/src/app.service.ts#L9)
