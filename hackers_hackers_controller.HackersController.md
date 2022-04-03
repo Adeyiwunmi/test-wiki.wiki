@@ -32,8 +32,8 @@ Says bad things
 
 `string`
 
-Striing
+String
 
 #### Defined in
 
-[hackers/hackers.controller.ts:10](https://github.com/Adeyiwunmi/test-wiki/blob/510d49e/src/hackers/hackers.controller.ts#L10)
+[hackers/hackers.controller.ts:10](https://github.com/Adeyiwunmi/test-wiki/blob/856b04f/src/hackers/hackers.controller.ts#L10)
