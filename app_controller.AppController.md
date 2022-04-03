@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[app.controller.ts:6](https://github.com/Adeyiwunmi/test-wiki/blob/3bd1698/src/app.controller.ts#L6)
+[app.controller.ts:6](https://github.com/Adeyiwunmi/test-wiki/blob/a32b8f6/src/app.controller.ts#L6)
 
 ## Methods
 
@@ -36,7 +36,7 @@
 
 ▸ **getHello**(): `string`
 
-takes in nothing
+takes in nothing, or sometimes all you haveeeeee
 
 #### Returns
 
@@ -46,4 +46,4 @@ Striing
 
 #### Defined in
 
-[app.controller.ts:13](https://github.com/Adeyiwunmi/test-wiki/blob/3bd1698/src/app.controller.ts#L13)
+[app.controller.ts:13](https://github.com/Adeyiwunmi/test-wiki/blob/a32b8f6/src/app.controller.ts#L13)
